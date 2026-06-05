@@ -1,2 +1,3 @@
 # VineetAlgorithm-demo
 This is my first Git repository
+Author - Vineet kumar jaiswal
